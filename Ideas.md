@@ -1,4 +1,4 @@
 w00t!
 
 ##test
-[home](../home/)
+[home](../)
